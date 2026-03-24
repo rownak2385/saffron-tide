@@ -19,6 +19,9 @@ window.tailwind.config = {
     }
   }
 };
+if (window.tailwind && typeof window.tailwind.refresh === "function") {
+  window.tailwind.refresh();
+}
 
 document.addEventListener("DOMContentLoaded", function () {
   var menuButton = document.querySelector("[data-mobile-menu-button]");

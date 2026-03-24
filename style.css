@@ -10,5 +10,6 @@ body {
 }
 
 .text-outline {
-  -webkit-text-stroke: 1px rgba(242, 231, 213, 0.25);
+  color: rgba(29, 29, 27, 0.16);
+  -webkit-text-stroke: 1px rgba(15, 76, 92, 0.2);
 }
