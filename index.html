@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saffron Tide | Coastal Dining</title>
+  <script src="script.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-body text-ink">
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-50 border-b border-white/50 bg-[#fffaf3]/85 backdrop-blur">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
+      <a href="#home" class="font-display text-2xl tracking-[0.2em] text-lagoon">SAFFRON TIDE</a>
+      <nav class="hidden gap-8 text-sm uppercase tracking-[0.2em] md:flex">
+        <a href="#about" class="transition hover:text-ember">Story</a>
+        <a href="#menu" class="transition hover:text-ember">Menu</a>
+        <a href="#experience" class="transition hover:text-ember">Experience</a>
+        <a href="#reserve" class="transition hover:text-ember">Reserve</a>
+      </nav>
+      <a href="#reserve" class="hidden rounded-full bg-lagoon px-5 py-2 text-sm font-semibold uppercase tracking-[0.18em] text-white transition hover:bg-ember md:inline-flex">Book Table</a>
+      <button type="button" aria-label="Toggle menu" aria-expanded="false" class="rounded-full border border-lagoon/30 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-lagoon transition hover:bg-lagoon hover:text-white md:hidden" data-mobile-menu-button>
+        Menu
+      </button>
+    </div>
+    <div class="hidden border-t border-white/40 px-6 py-4 md:hidden" data-mobile-menu>
+      <nav class="flex flex-col gap-3 text-sm uppercase tracking-[0.2em] text-lagoon">
+        <a href="#about" class="transition hover:text-ember" data-mobile-link>Story</a>
+        <a href="#menu" class="transition hover:text-ember" data-mobile-link>Menu</a>
+        <a href="#experience" class="transition hover:text-ember" data-mobile-link>Experience</a>
+        <a href="#reserve" class="transition hover:text-ember" data-mobile-link>Reserve</a>
+        <a href="#reserve" class="mt-2 rounded-full bg-lagoon px-5 py-3 text-center text-xs font-semibold uppercase tracking-[0.18em] text-white transition hover:bg-ember" data-mobile-link>Book Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden px-6 pb-16 pt-12 lg:px-10 lg:pb-24 lg:pt-20">
+      <div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+        <div>
+          <p class="mb-4 text-sm uppercase tracking-[0.35em] text-ember">Coastal fire kitchen</p>
+          <h1 class="font-display text-5xl leading-none text-lagoon sm:text-6xl lg:text-8xl">
+            A shoreline feast
+            <span class="text-outline block text-sand">with smoke, spice, and salt.</span>
+          </h1>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-700">
+            Saffron Tide serves wood-fired seafood, bright market vegetables, and handcrafted drinks in a warm room inspired by late golden-hour dinners on the coast.
+          </p>
+          <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+            <a href="#menu" class="rounded-full bg-ember px-7 py-4 text-center text-sm font-semibold uppercase tracking-[0.2em] text-white transition hover:bg-lagoon">Explore Menu</a>
+            <a href="#about" class="rounded-full border border-lagoon px-7 py-4 text-center text-sm font-semibold uppercase tracking-[0.2em] text-lagoon transition hover:bg-lagoon hover:text-white">Our Story</a>
+          </div>
+          <div class="mt-10 grid max-w-xl grid-cols-3 gap-4 border-t border-slate-300 pt-6">
+            <div>
+              <p class="text-3xl font-display text-lagoon">12+</p>
+              <p class="mt-2 text-sm uppercase tracking-[0.18em] text-slate-600">Signature plates</p>
+            </div>
+            <div>
+              <p class="text-3xl font-display text-lagoon">5 pm</p>
+              <p class="mt-2 text-sm uppercase tracking-[0.18em] text-slate-600">Dinner starts</p>
+            </div>
+            <div>
+              <p class="text-3xl font-display text-lagoon">4.9</p>
+              <p class="mt-2 text-sm uppercase tracking-[0.18em] text-slate-600">Guest rating</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -left-8 top-10 hidden h-28 w-28 rounded-full border border-lagoon/20 bg-white/30 lg:block"></div>
+          <div class="absolute -right-6 bottom-10 h-32 w-32 rounded-full bg-citrus/30 blur-2xl"></div>
+          <div class="relative overflow-hidden rounded-[2rem] bg-lagoon p-6 shadow-card">
+            <div class="rounded-[1.5rem] border border-white/15 bg-[linear-gradient(135deg,rgba(255,255,255,0.16),rgba(255,255,255,0.04))] p-6">
+              <div class="rounded-[1.5rem] bg-[url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80')] bg-cover bg-center px-6 pb-8 pt-80">
+                <div class="max-w-xs rounded-3xl bg-[#fffaf3]/90 p-5 backdrop-blur">
+                  <p class="text-xs uppercase tracking-[0.3em] text-ember">Chef's pick</p>
+                  <h2 class="mt-2 font-display text-3xl text-lagoon">Charred Citrus Prawn</h2>
+                  <p class="mt-3 text-sm leading-6 text-slate-700">
+                    Flame-kissed prawns, saffron butter, grilled lemon, fennel ash, and warm herb flatbread.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="px-6 py-16 lg:px-10 lg:py-24">
+      <div class="mx-auto grid max-w-7xl gap-10 rounded-[2.5rem] bg-white/70 p-8 shadow-card backdrop-blur lg:grid-cols-2 lg:p-12">
+        <div>
+          <p class="text-sm uppercase tracking-[0.3em] text-ember">Our story</p>
+          <h2 class="mt-4 font-display text-4xl text-lagoon sm:text-5xl">Rooted in the market. Finished by fire.</h2>
+        </div>
+        <div class="space-y-5 text-lg leading-8 text-slate-700">
+          <p>
+            Every plate starts with seasonal produce, line-caught seafood, and slow-built sauces. Our kitchen leans on open flame, bright acidity, and generous spice instead of heavy presentation.
+          </p>
+          <p>
+            The room is designed for long dinners: textured plaster, sea-glass tones, candlelight, and a soundtrack that stays low enough for conversation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="px-6 py-16 lg:px-10 lg:py-24">
+      <div class="mx-auto max-w-7xl">
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-sm uppercase tracking-[0.3em] text-ember">Menu highlights</p>
+            <h2 class="mt-3 font-display text-4xl text-lagoon sm:text-5xl">Seasonal dishes with a coastal edge</h2>
+          </div>
+          <p class="max-w-xl text-base leading-7 text-slate-700">
+            Built for a one-page showcase, this sample menu balances signature dishes, lighter starters, and a short dessert finish.
+          </p>
+        </div>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <article class="rounded-[2rem] bg-white/80 p-6 shadow-card">
+            <p class="text-sm uppercase tracking-[0.2em] text-ember">Starter</p>
+            <h3 class="mt-3 font-display text-3xl text-lagoon">Tuna Crudo</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Green mango, chili oil, crispy shallots, lime leaf.</p>
+            <p class="mt-6 text-xl font-semibold">$16</p>
+          </article>
+          <article class="rounded-[2rem] bg-lagoon p-6 text-white shadow-card">
+            <p class="text-sm uppercase tracking-[0.2em] text-citrus">Signature</p>
+            <h3 class="mt-3 font-display text-3xl">Coal-Roasted Snapper</h3>
+            <p class="mt-3 text-sm leading-6 text-white/80">Saffron potato, blistered tomato, caper brown butter.</p>
+            <p class="mt-6 text-xl font-semibold">$29</p>
+          </article>
+          <article class="rounded-[2rem] bg-white/80 p-6 shadow-card">
+            <p class="text-sm uppercase tracking-[0.2em] text-ember">Pasta</p>
+            <h3 class="mt-3 font-display text-3xl text-lagoon">Crab Linguine</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Fresh chili, garlic crumbs, parsley, roasted lemon.</p>
+            <p class="mt-6 text-xl font-semibold">$24</p>
+          </article>
+          <article class="rounded-[2rem] bg-white/80 p-6 shadow-card">
+            <p class="text-sm uppercase tracking-[0.2em] text-ember">Dessert</p>
+            <h3 class="mt-3 font-display text-3xl text-lagoon">Olive Oil Cake</h3>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Citrus cream, pistachio dust, candied orange peel.</p>
+            <p class="mt-6 text-xl font-semibold">$11</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="px-6 py-16 lg:px-10 lg:py-24">
+      <div class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[0.95fr_1.05fr]">
+        <div class="rounded-[2rem] bg-ember p-8 text-white shadow-card lg:p-10">
+          <p class="text-sm uppercase tracking-[0.3em] text-sand">Atmosphere</p>
+          <h2 class="mt-4 font-display text-4xl sm:text-5xl">Dinner that feels cinematic, not formal.</h2>
+          <p class="mt-6 max-w-xl text-base leading-8 text-white/85">
+            Open kitchen energy, candlelit tables, and a cocktail list built around citrus, herbs, and low-proof spritzes.
+          </p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2">
+          <div class="rounded-[2rem] bg-white/80 p-8 shadow-card">
+            <p class="text-sm uppercase tracking-[0.2em] text-ember">Fresh daily</p>
+            <h3 class="mt-3 font-display text-3xl text-lagoon">Local sourcing</h3>
+            <p class="mt-4 leading-7 text-slate-700">Seafood from morning markets, produce selected around peak texture and sweetness.</p>
+          </div>
+          <div class="rounded-[2rem] bg-white/80 p-8 shadow-card">
+            <p class="text-sm uppercase tracking-[0.2em] text-ember">Curated drinks</p>
+            <h3 class="mt-3 font-display text-3xl text-lagoon">Bar program</h3>
+            <p class="mt-4 leading-7 text-slate-700">House tonics, spice-forward cocktails, and a concise natural wine list.</p>
+          </div>
+          <div class="rounded-[2rem] bg-white/80 p-8 shadow-card md:col-span-2">
+            <p class="text-sm uppercase tracking-[0.2em] text-ember">Private dining</p>
+            <h3 class="mt-3 font-display text-3xl text-lagoon">Gather for birthdays, rehearsal dinners, and chef's table nights</h3>
+            <p class="mt-4 max-w-3xl leading-7 text-slate-700">Reserve the back room for up to 18 guests with a set menu centered on seafood roasts, market sides, and seasonal dessert platters.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reserve" class="px-6 pb-20 pt-8 lg:px-10 lg:pb-24">
+      <div class="mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-lagoon shadow-card">
+        <div class="grid gap-8 px-8 py-10 lg:grid-cols-[1fr_0.8fr] lg:px-12 lg:py-14">
+          <div class="text-white">
+            <p class="text-sm uppercase tracking-[0.3em] text-citrus">Reservations</p>
+            <h2 class="mt-4 font-display text-4xl sm:text-5xl">Save your table for tonight.</h2>
+            <p class="mt-5 max-w-2xl text-base leading-8 text-white/80">
+              Open Tuesday to Sunday, 5:00 PM to 11:30 PM.
+              Walk-ins welcome when available, reservations recommended for prime hours.
+            </p>
+          </div>
+          <div class="rounded-[2rem] bg-white/95 p-8">
+            <div class="space-y-4 text-sm uppercase tracking-[0.18em] text-slate-500">
+              <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+                <span>Phone</span>
+                <span class="font-semibold text-lagoon">(555) 014-2273</span>
+              </div>
+              <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+                <span>Email</span>
+                <span class="font-semibold text-lagoon">hello@saffrontide.com</span>
+              </div>
+              <div class="flex items-center justify-between pb-1">
+                <span>Address</span>
+                <span class="text-right font-semibold text-lagoon">18 Harbor Lane<br>Seabrook</span>
+              </div>
+            </div>
+            <a href="mailto:hello@saffrontide.com" class="mt-8 block rounded-full bg-ember px-6 py-4 text-center text-sm font-semibold uppercase tracking-[0.2em] text-white transition hover:bg-lagoon">Request Reservation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 px-6 py-6 lg:px-10">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 text-sm text-slate-600 md:flex-row md:items-center md:justify-between">
+      <p>&copy; 2026 Saffron Tide. Built as a one-page restaurant landing page.</p>
+      <p>HTML + CSS + Tailwind only.</p>
+    </div>
+  </footer>
+</body>
+</html>
